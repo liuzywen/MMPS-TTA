@@ -1,0 +1,42 @@
+Traceback (most recent call last):
+
+  File "H:\zjn\code\TTA\our\Style_TTA_retriva_text\POLYP\vptta.py", line 712, in <module>
+    TTA = VPTTA(config)
+
+  File "H:\zjn\code\TTA\our\Style_TTA_retriva_text\POLYP\vptta.py", line 91, in __init__
+    self.medgemma_model = AutoModelForImageTextToText.from_pretrained(
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\transformers\models\auto\auto_factory.py", line 573, in from_pretrained
+    return model_class.from_pretrained(
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\transformers\modeling_utils.py", line 272, in _wrapper
+    return func(*args, **kwargs)
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\transformers\modeling_utils.py", line 4455, in from_pretrained
+    ) = cls._load_pretrained_model(
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\transformers\modeling_utils.py", line 4906, in _load_pretrained_model
+    model_to_load.load_state_dict(state_dict, strict=False, assign=assign_params)
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\torch\nn\modules\module.py", line 2138, in load_state_dict
+    load(self, state_dict)
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\torch\nn\modules\module.py", line 2126, in load
+    load(child, child_state_dict, child_prefix)
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\torch\nn\modules\module.py", line 2126, in load
+    load(child, child_state_dict, child_prefix)
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\torch\nn\modules\module.py", line 2126, in load
+    load(child, child_state_dict, child_prefix)
+
+  [Previous line repeated 3 more times]
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\torch\nn\modules\module.py", line 2120, in load
+    module._load_from_state_dict(
+
+  File "C:\Users\Administrator\.conda\envs\ukan\lib\site-packages\torch\nn\modules\module.py", line 2040, in _load_from_state_dict
+    param.copy_(input_param)
+
+KeyboardInterrupt
+

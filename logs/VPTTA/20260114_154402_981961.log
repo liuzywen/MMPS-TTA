@@ -1,0 +1,13 @@
+************************************************************
+Source BKAI, target:CVC, Test Metrics Mean:  {'Dice': 81.422747514371, 'Enhanced_Align': 89.52008964458575, 'Structure_Measure': 85.27162204113097}
+81.42/89.52/85.27
+************************************************************
+Source CVC-ClinicDB, target:CVC, Test Metrics Mean:  {'Dice': 84.23702141859938, 'Enhanced_Align': 91.69018895778686, 'Structure_Measure': 87.97944213970881}
+84.24/91.69/87.98
+************************************************************
+Source ETIS-LaribPolypDB, target:CVC, Test Metrics Mean:  {'Dice': 85.97085318803954, 'Enhanced_Align': 93.01965595558354, 'Structure_Measure': 88.7000482498882}
+85.97/93.02/88.70
+************************************************************
+Source Kvasir-SEG, target:CVC, Test Metrics Mean:  {'Dice': 79.17208042416691, 'Enhanced_Align': 88.80603005584078, 'Structure_Measure': 86.31444905766156}
+79.17/88.81/86.31
+avg metric: 82.70/90.76/87.07
