@@ -1,5 +1,5 @@
 # MMPS-TTA: Test-Time Adaptation for Multimodal Polyp Segmentation
-has been published by JBHI. 
+has been accepted by JBHI. 
 
 ![Main](Main.png)
 
