@@ -1,5 +1,5 @@
 # MMPS-TTA: Test-Time Adaptation for Multimodal Polyp Segmentation
-
+has been published by JBHI. 
 
 ![Main](Main.png)
 
@@ -9,5 +9,6 @@
 
 
 # Code
-链接: https://pan.baidu.com/s/1t4kSveymZS9xtISIPoEaXQ 
-提取码: Code is coming...
+链接: https://pan.baidu.com/s/1bwY3uAphab2hHx1zRwkbwQ?pwd=ziv8 提取码: ziv8 
+
+
